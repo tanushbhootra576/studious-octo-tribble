@@ -30,6 +30,4 @@ Thumbs.db
 
 # Lock files (keep client/package-lock.json, ignore root)
 /package-lock.json
-config.bat
-temp_auto_push.bat
 temp_interactive_push.bat
